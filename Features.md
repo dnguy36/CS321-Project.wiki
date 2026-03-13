@@ -1,0 +1,4 @@
+**List of features:**
+* Directions display for how to input start and end points on map
+* Selecting specific starting and destination markers on map just by using a mouse
+* Dropdown selection of start and destination buildings 
