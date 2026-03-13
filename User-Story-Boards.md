@@ -19,5 +19,4 @@ Inefficiency: The user may go in the wrong direction and lose track of the route
 5. The user is shown a route from the starting marker and destination marker
 Efficiency: The user is shown the markers as a reference in case they lose track of path and direction
 
-
-
+# Shortest path Display
