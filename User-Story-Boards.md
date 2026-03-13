@@ -11,7 +11,7 @@ Inefficiency: The user may go in the wrong direction and lose track of the route
 
 
 **With feature:**
-
+![Untitled drawing (1)](https://github.com/user-attachments/assets/d37cbfa1-e6cd-4aab-ad6d-48a3a121d675)
 1. While they are on campus, the user opens the GMU pathfinder app on their phone or laptop
 2. The user comes across a sidebar and a map display
 3. The user clicks on a specific map location as their starting position. The starting marker appears as a green marker. 
