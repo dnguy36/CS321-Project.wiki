@@ -5,7 +5,7 @@
 
 * Map Display
 
-* Selecting specific starting and destination markers on map just by using a mouse
+* Selecting specific starting and destination markers on map just by using a mouse/finger
 
 * Dropdown selection of start and destination buildings 
 
