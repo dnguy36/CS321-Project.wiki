@@ -7,6 +7,7 @@
 1. The user opens their phone or laptop on the GMU campus and finds an online GMU campus map in online pdf format.
 2. The user approximates position where they are and their desired endpoint on the map from memory
 3. They form an approximate route to walk and the user proceeds to walk
+
 Inefficiency: The user may go in the wrong direction and lose track of the route they thought of, and what makes it worse is that they have no reference to go back to since they approximated the start and end distances from memory.
 
 
@@ -17,6 +18,7 @@ Inefficiency: The user may go in the wrong direction and lose track of the route
 3. The user clicks on a specific map location as their starting position. The starting marker appears as a green marker. 
 4. The user then clicks on another specific map location as their destination. The destination marker appears as a red marker.
 5. The user is shown a route from the starting marker and destination marker
+
 Efficiency: The user is shown the markers as a reference in case they lose track of path and direction
 
 # Shortest path Display
