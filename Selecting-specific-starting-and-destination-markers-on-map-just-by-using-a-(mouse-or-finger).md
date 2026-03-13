@@ -1,0 +1,1 @@
+**Goal:** Selecting specific starting and destination markers on the map to not forget directional orientation
