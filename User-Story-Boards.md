@@ -19,6 +19,6 @@ Inefficiency: The user may go in the wrong direction and lose track of the route
 4. The user then clicks on another specific map location as their destination. The destination marker appears as a red marker.
 5. The user is shown a route from the starting marker and destination marker
 
-Efficiency: The user is shown the markers as a reference in case they lose track of path and direction
+Efficiency: The user is shown the markers as a reference in case they lose track of the path and direction
 
 # Shortest path Display
