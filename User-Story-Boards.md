@@ -4,7 +4,7 @@
 
 **Without feature:**
 
-<img width="550" height="550" alt="Without Feature Storyboard" src="https://github.com/user-attachments/assets/7b545f64-adb3-4c11-8e7c-3aef56ae4c5c" />
+<img width="700" height="550" alt="Without Feature Storyboard" src="https://github.com/user-attachments/assets/7b545f64-adb3-4c11-8e7c-3aef56ae4c5c" />
 
 Steps:
 1. The user opens their phone or laptop on the GMU campus and finds an online GMU campus map in online pdf format.
