@@ -53,17 +53,6 @@ Once the user provides query input of the start building and destination buildin
 
 ---
 
-## Navigation
-- [System Overview](System-Overview)
-- [Use Case Diagram](Use-Case-Diagram)
-- [Features (Backlog)](Features)
-- [User Stories](User-Stories)
-- [MVP Plan](MVP-Plan)
-- [Architecture / Design](Architecture)
-- [Research / References](Research)
-
----
-
 ## Repository
 GitHub Repository:  
 https://github.com/dnguy36/CS321
