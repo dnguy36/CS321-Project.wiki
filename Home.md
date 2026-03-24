@@ -20,11 +20,18 @@ Users can select a starting point and destination, and the system will compute a
 
 ---
 
-## Core Features (MVP)
-- Select start and destination locations  
-- Compute optimal path using A* algorithm  
-- Display route on interactive campus map  
-- Show distance and estimated walking time  
+**List of features:**
+* Directions display for how to input start and end points on map
+
+* Shortest path Display 
+
+* Map Display
+
+* [Selecting specific starting and destination markers on map just by using a mouse/finger](https://github.com/dnguy36/CS321-Project/wiki/User-Story-Boards#selecting-specific-starting-and-destination-markers-on-map-just-by-using-a-mouse-or-finger)
+
+* Dropdown selection of start and destination buildings 
+
+* Hovering over marker points to display what they are
 
 ---
 
