@@ -45,7 +45,6 @@ Once the user provides query input of the start building and destination buildin
 ## Tech Stack
 - Python (FastAPI)
 - OpenStreetMap (OSMnx)
-- NetworkX (Graph handling)
 - Leaflet.js (Map visualization)
 - HTML / CSS / JavaScript
 - GraphML (graph storage)
