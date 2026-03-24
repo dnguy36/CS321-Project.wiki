@@ -5,11 +5,11 @@ A web-based application that helps users navigate George Mason University by com
 ---
 
 ## Team Members
--Dat Nguyen
--Shaima Tora
--Yusef Musa  
--Al Rahman
--Ryan Chowdhury
+- Dat Nguyen
+- Shaima Tora
+- Yusef Musa  
+- Al Rahman
+- Ryan Chowdhury
 
 <!--EndFragment-->
 </body>
