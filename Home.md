@@ -20,7 +20,7 @@ Users can select a starting point and destination, and the system will compute a
 
 ---
 
-**List of features:**
+## List of features:
 * Directions display for how to input start and end points on map
 
 * Shortest path Display 
