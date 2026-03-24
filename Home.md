@@ -11,10 +11,6 @@ A web-based application that helps users navigate George Mason University by com
 - Al Rahman
 - Ryan Chowdhury
 
-<!--EndFragment-->
-</body>
-</html>
-
 ---
 
 ## Project Overview
