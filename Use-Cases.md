@@ -12,7 +12,9 @@ Steps:
 * The user then clicks on another specific location as the end location on the map and a red marker appears for that location
 * The page updates with the two markers on the page
 
-**Use Case Diagram goes here**
+
+<img width="650" height="500" alt="Use Case Diagram" src="https://github.com/user-attachments/assets/d4e477cc-c6ad-4503-8865-a85336662254" />
+
 
 
 
