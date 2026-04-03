@@ -17,7 +17,7 @@ Inefficiency: The user may go in the wrong direction and lose track of the route
 
 **With feature:**
 
-<img width="800" height="50" alt="with" src="https://github.com/user-attachments/assets/28e95942-a68b-4fec-85af-ad22a41ac559" />
+<img width="800" height="550" alt="with" src="https://github.com/user-attachments/assets/28e95942-a68b-4fec-85af-ad22a41ac559" />
 
 
 Steps:
