@@ -17,7 +17,8 @@ Inefficiency: The user may go in the wrong direction and lose track of the route
 
 **With feature:**
 
-<img width="800" height="550" alt="With Feature Storyboard" src="https://github.com/user-attachments/assets/7b455656-4c82-4e68-91d4-2fdb01de9f5b" />
+<img width="800" height="50" alt="with" src="https://github.com/user-attachments/assets/28e95942-a68b-4fec-85af-ad22a41ac559" />
+
 
 Steps:
 1. While they are on campus, the user opens the GMU pathfinder app on their phone or laptop. They come across a sidebar and a map display.
