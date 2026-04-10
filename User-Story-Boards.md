@@ -4,8 +4,7 @@
 
 **Without feature:**
 
-<img width="800" height="550" alt="without" src="https://github.com/user-attachments/assets/82f55945-3989-4f94-b4f8-85ed5d71024c" />
-
+<img width="1000" height="600" alt="Untitled drawing (3)" src="https://github.com/user-attachments/assets/d82f0f6b-2e2b-4870-9ff3-b2edbb065d46" />
 
 Steps:
 1. The user opens their phone or laptop on the GMU campus and finds an online GMU campus map in online pdf format.
@@ -18,8 +17,7 @@ Inefficiency: The user may go in the wrong direction and lose track of the route
 
 **With feature:**
 
-<img width="800" height="550" alt="with" src="https://github.com/user-attachments/assets/28e95942-a68b-4fec-85af-ad22a41ac559" />
-
+<img width="918" height="632" alt="Untitled drawing (4)" src="https://github.com/user-attachments/assets/b3658dcc-1cf9-4533-b017-07d5f96dc434" />
 
 Steps:
 1. While they are on campus, the user opens the GMU pathfinder app on their phone or laptop. They come across a sidebar and a map display.
