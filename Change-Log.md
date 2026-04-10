@@ -1,1 +1,3 @@
 4/10/2026 - 4/17/2026
+
+Change 1: We made changes to the class diagram to better fit the updated code for app.js
