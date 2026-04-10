@@ -24,3 +24,7 @@ Responsibilities:
 - Maintained connections between user selections and map updates
 - Mangage start and end markers 
 
+Sequence diagram
+
+<img width="960" height="720" alt="Sequence diagram" src="https://github.com/user-attachments/assets/d79116bc-9790-450a-88c2-fa439a53a175" />
+
