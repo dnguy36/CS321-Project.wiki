@@ -1,11 +1,11 @@
 The project was divided into different class types: Map, POI, Graph, and Routing
 
 Use Case Diagram was collaborative and shared amongst members
-- Shaima: 40%
-- Ryan Chowdhury: 15%
-- Al Rahman: 15%
-- Dat Nguyen: 15%
-- Yusef Musa: 15%
+- Shaima: 40% (Main diagram)
+- Ryan Chowdhury: 15% (Steps)
+- Al Rahman: 15% (Steps)
+- Dat Nguyen: 15% (Goal)
+- Yusef Musa: 15% (Steps)
 
 ## Members with individual tasks
 ### Ryan Chowdhury
