@@ -4,8 +4,8 @@ Use Case Diagram was collaborative and shared amongst members
 - Shaima: 40% (Main diagram)
 - Ryan Chowdhury: 15% (Steps)
 - Al Rahman: 15% (Steps)
-- Dat Nguyen: 15% (Goal)
-- Yusef Musa: 15% (Steps)
+- Dat Nguyen: 15% (Goal and description)
+- Yusef Musa: 15% (Steps and actor)
 
 ## Members with individual tasks
 ### Ryan Chowdhury
