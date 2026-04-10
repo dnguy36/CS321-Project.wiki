@@ -7,6 +7,7 @@ Use Case Diagram was collaborative and shared amongst members
 - Dat Nguyen: 15%
 - Yusef Musa: 15%
 
+## Members with individual tasks
 ### Ryan Chowdhury
 
 The portion of code worked on was in the app.js file from lines 93 to 173. 
