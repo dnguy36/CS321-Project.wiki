@@ -1,5 +1,7 @@
 The project was divided into different class types: Map, POI, Graph, and Routing
 
+The Class Diagram was collaborative and shared amongst members
+
 Use Case Diagram was collaborative and shared amongst members
 - Shaima: 40% (Main diagram)
 - Ryan Chowdhury: 15% (Steps)
