@@ -9,10 +9,10 @@ The Class Diagram was collaborative and shared amongst members
 
 Use Case Diagram was collaborative and shared amongst members
 - Shaima: 40% (Main diagram)
-- Ryan Chowdhury: 15% (Steps)
-- Al Rahman: 15% (Steps)
-- Dat Nguyen: 15% (Goal and description)
-- Yusef Musa: 15% (Steps and actor)
+- Ryan Chowdhury: 15% (Steps and main diagram)
+- Al Rahman: 15% (Steps and main diagram)
+- Dat Nguyen: 15% (Goal, description, and main diagram)
+- Yusef Musa: 15% (Steps, actor, and main diagram)
 
 ## Members with individual tasks
 ### Ryan Chowdhury
