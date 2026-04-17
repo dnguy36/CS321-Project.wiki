@@ -1,13 +1,13 @@
 The project was divided into different class types: Map, POI, Graph, and Routing
 The User Storyboard feature was collaborative and shared amongst members
-- Shaima: 
+- Shaima Tora: 
 - Ryan Chowdhury: 
 - Al Rahman: 
 - Dat Nguyen: 
 - Yusef Musa: 
 
 The Class Diagram was collaborative and shared amongst members
-- Shaima: 
+- Shaima Tora: 
 - Ryan Chowdhury: 20% (Worked on Attributes of class type: Map)
 - Al Rahman: 
 - Dat Nguyen: 
@@ -34,3 +34,12 @@ Sequence diagram
 
 <img width="760" height="520" alt="Sequence diagram" src="https://github.com/user-attachments/assets/d79116bc-9790-450a-88c2-fa439a53a175" />
 
+### Shaima Tora
+
+Code:
+
+Responsibilities:
+
+Sequence Diagram:
+
+<img width="760" height="520" alt="Dropdown Sequence Diagram" src="https://github.com/user-attachments/assets/5d748282-5fe7-45b3-8d43-88fae27ca0aa" />
