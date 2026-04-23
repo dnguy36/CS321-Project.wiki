@@ -2,7 +2,7 @@ The project was divided into different class types: Map, POI, Graph, and Routing
 
 The User Storyboard feature was collaborative and shared amongst members
 - Shaima Tora: 
-- Ryan Chowdhury: 20% (Worked on steps on the user storyboard)
+- Ryan Chowdhury: 20% (Worked on steps of the user storyboard)
 - Al Rahman: 
 - Dat Nguyen: 
 - Yusef Musa: 
