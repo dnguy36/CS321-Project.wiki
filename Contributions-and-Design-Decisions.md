@@ -24,15 +24,13 @@ Use Case Diagram was collaborative and shared amongst members
 ## Members with individual tasks
 ### Ryan Chowdhury
 
-The portion of code worked on was in the app.js file from lines 93 to 173. I also reupdated the code for build_graph.py
+I made updates to the code for build_graph.py
 
 Responsibilities:   
-- Implemented clicking mechanism by using handlers for user interaction
-- Maintained connections between user selections and map updates
-- Manage start and end markers
 - Build graph 
+- Edit Json data
 
-Sequence diagram (app.js 93-173)
+Sequence diagram
 
 <img width="760" height="520" alt="Sequence diagram" src="https://github.com/user-attachments/assets/d79116bc-9790-450a-88c2-fa439a53a175" />
 
