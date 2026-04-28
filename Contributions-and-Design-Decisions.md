@@ -32,11 +32,12 @@ Responsibilities:
 
 Sequence diagram (OSM --> project --> save as GraphML)
 
-<img width="760" height="520" alt="Sequence Diagram  graph download from OSM → project → save as GraphML  (1)" src="https://github.com/user-attachments/assets/d34e3ff6-daca-47fa-b70d-100ec1b2cdaf" />
+<img width="760" height="520" alt="Sequence Diagram  graph download from OSM → project → save as GraphML " src="https://github.com/user-attachments/assets/0a909515-2276-4fdc-aea5-de34572a6205" />
 
 Sequence diagram (load GraphML --> convert edge lengths --> return graph)
 
-<img width="760" height="520" alt="Sequence Diagram load GraphML → convert edge lengths → return graph   (1)" src="https://github.com/user-attachments/assets/bdd87524-1f30-4ba2-b81b-5f76f5ed1534" />
+<img width="760" height="520" alt="Sequence Diagram load GraphML → convert edge lengths → return graph  " src="https://github.com/user-attachments/assets/e63f4611-6dd3-4bf9-a3f3-75372c231e43" />
+
 
 Conceptual Class diagram (CampusGraph, Building, WalkingPath)
 
