@@ -27,8 +27,8 @@ Use Case Diagram was collaborative and shared amongst members
 I made updates to the code for build_graph.py
 
 Responsibilities:   
-- Build graph 
-- Edit Json data
+- Building the graph
+- Editting JSON data
 
 Sequence diagram (OSM --> project --> save as GraphML)
 
