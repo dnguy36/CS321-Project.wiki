@@ -75,7 +75,7 @@ Sequence Diagram:
 
 <img width="800" height="400" alt="Diagram 2_ Detailed Class Diagram" src="https://github.com/user-attachments/assets/ea3da089-c76e-476f-9352-840ab3b21fc2" />
 
-### **The A* Execution Sequence**
+### **The A\* Execution Sequence**
 
 <img width="800" height="400" alt="Diagram 3_ Execution Sequence (1)" src="https://github.com/user-attachments/assets/f3c0470e-a923-4a0d-962d-3548cd19a6e2" />
 
