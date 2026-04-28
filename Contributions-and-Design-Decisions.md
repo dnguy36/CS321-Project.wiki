@@ -35,6 +35,10 @@ Sequence diagram
 
 <img width="760" height="520" alt="Sequence diagram" src="https://github.com/user-attachments/assets/d79116bc-9790-450a-88c2-fa439a53a175" />
 
+Conceptual Class diagram (CampusGraph, Building, WalkingPath)
+
+<img width="960" height="720" alt="Conceptual Class Diagram" src="https://github.com/user-attachments/assets/f737cfae-7eb4-4709-b3b2-fd82237f28c2" />
+
 ### Shaima Tora
 
 Code:
