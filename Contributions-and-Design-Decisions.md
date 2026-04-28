@@ -32,13 +32,18 @@ Responsibilities:
 - Manage start and end markers
 - Build graph 
 
-Sequence diagram
+Sequence diagram (app.js 93-173)
 
 <img width="760" height="520" alt="Sequence diagram" src="https://github.com/user-attachments/assets/d79116bc-9790-450a-88c2-fa439a53a175" />
 
 Conceptual Class diagram (CampusGraph, Building, WalkingPath)
 
 <img width="760" height="520" alt="Conceptual Class Diagram" src="https://github.com/user-attachments/assets/f737cfae-7eb4-4709-b3b2-fd82237f28c2" />
+
+Detailed Class diagram (build_graph module with methods and return types)
+
+<img width="760" height="520" alt="Detailed Class Diagram" src="https://github.com/user-attachments/assets/9199ece8-88fe-4afc-b537-52d79aa28827" />
+
 
 ### Shaima Tora
 
