@@ -34,6 +34,10 @@ Sequence diagram (OSM --> project --> save as GraphML)
 
 <img width="760" height="520" alt="Sequence Diagram  graph download from OSM → project → save as GraphML  (1)" src="https://github.com/user-attachments/assets/d34e3ff6-daca-47fa-b70d-100ec1b2cdaf" />
 
+Sequence diagram (load GraphML --> convert edge lengths --> return graph)
+
+<img width="760" height="520" alt="Sequence Diagram load GraphML → convert edge lengths → return graph  " src="https://github.com/user-attachments/assets/9bd96a1b-f06c-406a-ae8f-60cd4c8682b7" />
+
 Conceptual Class diagram (CampusGraph, Building, WalkingPath)
 
 <img width="760" height="520" alt="Conceptual Class Diagram" src="https://github.com/user-attachments/assets/f737cfae-7eb4-4709-b3b2-fd82237f28c2" />
