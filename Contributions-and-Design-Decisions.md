@@ -41,12 +41,11 @@ Sequence diagram (load GraphML --> convert edge lengths --> return graph)
 
 Conceptual Class diagram (CampusGraph, Building, WalkingPath)
 
-<img width="760" height="520" alt="Conceptual Class Diagram" src="https://github.com/user-attachments/assets/f737cfae-7eb4-4709-b3b2-fd82237f28c2" />
+<img width="760" height="520" alt="Conceptual Class Diagram (1)" src="https://github.com/user-attachments/assets/1f7ded9f-17b1-40dd-92a8-58aa16d0327e" />
 
 Detailed Class diagram (build_graph module with methods and return types)
 
-<img width="760" height="520" alt="Detailed Class Diagram" src="https://github.com/user-attachments/assets/9199ece8-88fe-4afc-b537-52d79aa28827" />
-
+<img width="760" height="520" alt="Detailed Class Diagram (1)" src="https://github.com/user-attachments/assets/09de7078-088d-41a0-8ac9-c1c91b473d33" />
 
 ### Shaima Tora
 
