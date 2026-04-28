@@ -32,7 +32,7 @@ Responsibilities:
 
 Sequence diagram
 
-<img width="960" height="720" alt="Sequence Diagram  graph download from OSM → project → save as GraphML  (1)" src="https://github.com/user-attachments/assets/d34e3ff6-daca-47fa-b70d-100ec1b2cdaf" />
+<img width="760" height="520" alt="Sequence Diagram  graph download from OSM → project → save as GraphML  (1)" src="https://github.com/user-attachments/assets/d34e3ff6-daca-47fa-b70d-100ec1b2cdaf" />
 
 Conceptual Class diagram (CampusGraph, Building, WalkingPath)
 
