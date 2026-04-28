@@ -30,7 +30,7 @@ Responsibilities:
 - Build graph 
 - Edit Json data
 
-Sequence diagram
+Sequence diagram (OSM --> project --> save as GraphML)
 
 <img width="760" height="520" alt="Sequence Diagram  graph download from OSM → project → save as GraphML  (1)" src="https://github.com/user-attachments/assets/d34e3ff6-daca-47fa-b70d-100ec1b2cdaf" />
 
