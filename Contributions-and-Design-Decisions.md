@@ -5,14 +5,14 @@ The User Storyboard feature was collaborative and shared amongst members
 - Ryan Chowdhury: 20% (Worked on steps of the user storyboard)
 - Al Rahman: 
 - Dat Nguyen: 
-- Yusef Musa: 
+- Yusef Musa: 30% (worked on final version)
 
 The Class Diagram was collaborative and shared amongst members
 - Shaima Tora: 
 - Ryan Chowdhury: 20% (Worked on Attributes of class type: Map)
 - Al Rahman: 
 - Dat Nguyen: 
-- Yusef Musa: 
+- Yusef Musa: 10% (Diagram Relationships)
 
 Use Case Diagram was collaborative and shared amongst members
 - Shaima: 40% (Main diagram)
@@ -21,8 +21,8 @@ Use Case Diagram was collaborative and shared amongst members
 - Dat Nguyen: 15% (Goal, description, and main diagram)
 - Yusef Musa: 15% (Steps, actor, and main diagram)
 
-## Members with individual tasks
-### Ryan Chowdhury
+# Members with individual tasks
+## Ryan Chowdhury
 
 I made updates to the code for build_graph.py
 
@@ -47,7 +47,7 @@ Detailed Class diagram (build_graph module with methods and return types)
 
 <img width="760" height="520" alt="Detailed Class Diagram (1)" src="https://github.com/user-attachments/assets/09de7078-088d-41a0-8ac9-c1c91b473d33" />
 
-### Shaima Tora
+## Shaima Tora
 
 Code:
 
@@ -56,3 +56,31 @@ Responsibilities:
 Sequence Diagram:
 
 <img width="760" height="520" alt="Dropdown Sequence Diagram" src="https://github.com/user-attachments/assets/5d748282-5fe7-45b3-8d43-88fae27ca0aa" />
+
+## Yusef Musa 
+
+**Responsiblities:**
+- Pathfinding
+- Business Logic
+
+**Files:** 
+- routing.py
+- graph_utils.py
+
+### **The Conceptual Class Diagram**
+
+<img width="800" height="600" alt="Diagram 1_ The Conceptual Class Diagram (1)" src="https://github.com/user-attachments/assets/4fc055d8-bb7a-4777-b3ba-50cbdab02082" />
+
+### **Detailed Class Diagram**
+
+<img width="800" height="400" alt="Diagram 2_ Detailed Class Diagram" src="https://github.com/user-attachments/assets/ea3da089-c76e-476f-9352-840ab3b21fc2" />
+
+### **The A* Execution Sequence**
+
+<img width="800" height="400" alt="Diagram 3_ Execution Sequence (1)" src="https://github.com/user-attachments/assets/f3c0470e-a923-4a0d-962d-3548cd19a6e2" />
+
+### **Nearest Node Snapping**
+
+<img width="800" height="400" alt="Diagram 4_ Nearest Node Snapping" src="https://github.com/user-attachments/assets/9a1ac0c9-f5ef-4226-a02f-4396c886a8fc" />
+
+
