@@ -1,7 +1,7 @@
 The project was divided into different class types: Map, POI, Graph, and Routing
 
 The User Storyboard feature was collaborative and shared amongst members
-- Shaima Tora: 
+- Shaima Tora: 15% (Worked on the first draft)
 - Ryan Chowdhury: 20% (Worked on steps of the user storyboard)
 - Al Rahman: 
 - Dat Nguyen: 
@@ -49,13 +49,30 @@ Detailed Class diagram (build_graph module with methods and return types)
 
 ## Shaima Tora
 
-Code:
-
 Responsibilities:
+- UI Design
+- Map Interaction Logic
 
-Sequence Diagram:
+Files:
+- index.html
+- style.css
+- app.js
 
-<img width="760" height="520" alt="Dropdown Sequence Diagram" src="https://github.com/user-attachments/assets/5d748282-5fe7-45b3-8d43-88fae27ca0aa" />
+#### Sequence Diagram (Dropdown):
+
+<img width="760" height="520" alt="Dropdown Sequence Diagram" src="https://github.com/user-attachments/assets/d812570c-cc2d-4550-8e36-9d8f659db7f4" />
+
+#### Sequence Diagram (Map Interaction):
+
+<img width="760" height="520" alt="Map Interaction Diagram" src="https://github.com/user-attachments/assets/401d7e68-c8c6-41fe-bc6c-f4e8296e6256" />
+
+#### Conceptual Class Diagram:
+
+<img width="760" height="520" alt="Conceptual Class Diagram" src="https://github.com/user-attachments/assets/a8d2c0f9-d965-4f9c-b469-321b4e217537" />
+
+#### Detailed Class Diagram:
+
+<img width="760" height="520" alt="Detailed Class Diagram" src="https://github.com/user-attachments/assets/559dc14d-4e8b-4e62-a867-886cc68548c5" />
 
 ## Yusef Musa 
 
