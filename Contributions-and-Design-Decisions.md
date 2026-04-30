@@ -3,16 +3,16 @@ The project was divided into different class types: Map, POI, Graph, and Routing
 The User Storyboard feature was collaborative and shared amongst members
 - Shaima Tora: 15% (Worked on the first draft)
 - Ryan Chowdhury: 20% (Worked on steps of the user storyboard)
-- Al Rahman: 
-- Dat Nguyen: 
+- Al Rahman: 20% (Worked on final version)
+- Dat Nguyen: 15% (Worked on the first draft)
 - Yusef Musa: 30% (worked on final version)
 
 The Class Diagram was collaborative and shared amongst members
-- Shaima Tora: 
-- Ryan Chowdhury: 20% (Worked on Attributes of class type: Map)
-- Al Rahman: 
-- Dat Nguyen: 
-- Yusef Musa: 10% (Diagram Relationships)
+- Shaima Tora: 25% 
+- Ryan Chowdhury: 20% 
+- Al Rahman: 25% 
+- Dat Nguyen: 20% 
+- Yusef Musa: 10% 
 
 Use Case Diagram was collaborative and shared amongst members
 - Shaima: 40% (Main diagram)
@@ -100,4 +100,28 @@ Files:
 
 <img width="800" height="400" alt="Diagram 4_ Nearest Node Snapping" src="https://github.com/user-attachments/assets/9a1ac0c9-f5ef-4226-a02f-4396c886a8fc" />
 
+## Dat Nguyen
 
+**Responsiblities:**
+- Ensured integration between frontend & backend
+- Reviewed PR / Code Review
+- Project structure
+
+**Files:** 
+- README.md
+
+### **Layered Diagram**
+
+<img width="809" height="520" alt="image" src="https://github.com/user-attachments/assets/c1a97f3d-6d2a-4d98-a719-e5b3dd6c1ff4" />
+
+### **End to End Diagram**
+
+<img width="821" height="609" alt="image" src="https://github.com/user-attachments/assets/14642968-4224-490c-87e8-c0acef284396" />
+
+### **Component Diagram**
+
+<img width="854" height="511" alt="image" src="https://github.com/user-attachments/assets/f5564209-745d-4bd9-8816-a77644c82e99" />
+
+### **Deployment Diagram**
+
+<img width="931" height="695" alt="image" src="https://github.com/user-attachments/assets/9c1fe41b-b5b0-44f3-a5f1-308c03831eff" />
