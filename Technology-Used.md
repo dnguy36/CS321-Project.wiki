@@ -31,3 +31,11 @@
 |------|----------------|
 | `campus_graph.graphml` | The pre-built map of GMU walking paths — 2,874 points and 7,846 connections |
 | `pois.json` | The names and GPS locations of 12 campus buildings |
+
+## Design patterns
+
+1. The campus map is only made once on startup and then reused for every request after that
+2. The API endpoints hide the pathfinding logic from the frontend
+3. The app loads a saved map file (cached) and only downloads from the internet if it doesn't already exist
+4. Each file is separated by one job keeping workspace clean
+5. Distance estimation in the A* algorithm is kept in a own function so it can be modified without modifying the rest of the algorithm
