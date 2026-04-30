@@ -11,7 +11,7 @@
 
 The A\* routing algorithm in our 'routing.py' was an original implementation based off the common algorithm. We did use help from https://www.geeksforgeeks.org/dsa/a-search-algorithm/ to get a foundation of the algorithm and tweaked it to work with our graph and project.
 
-The Haversine formula in 'graph_utils.py' was also based off https://www.geeksforgeeks.org/dsa/haversine-formula-to-find-distance-between-two-points-on-a-sphere/. We modified it to work for our project.
+The Haversine formula in 'graph_utils.py' was also based off https://github.com/mapado/haversine/blob/main/haversine/haversine.py. We modified it to work for our project.
 
 The OSMnx graph loading in 'building_graph.py' used snippets of code and inspiration from https://github.com/gboeing/osmnx-examples.
 
